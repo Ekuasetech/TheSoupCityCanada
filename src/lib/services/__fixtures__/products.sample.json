@@ -1,0 +1,51 @@
+{
+  "_note": "DEVELOPMENT FIXTURE ONLY. Fictional sample dishes used to preview the menu layout. Not real Biqbaq products, prices or URLs. Never shown in production.",
+  "products": [
+    {
+      "id": "sample-1",
+      "title": "Sample — Party Jollof Rice",
+      "title_fr": "Exemple — Riz jollof de fête",
+      "short_description": "Placeholder description for layout preview.",
+      "short_description_fr": "Description fictive pour l'aperçu de la mise en page.",
+      "description": "Fictional sample content used only in development to preview how a Biqbaq dish will look on this site.",
+      "price": 0,
+      "currency": "CAD",
+      "images": [{ "src": "/images/food/jollof-goat-dodo-efo.jpg", "alt": "Sample dish image" }],
+      "category": "Sample Rice",
+      "category_fr": "Riz exemple",
+      "availability": "in_stock",
+      "featured": true,
+      "url": "https://biqbaq.example/products/sample-1"
+    },
+    {
+      "id": "sample-2",
+      "title": "Sample — Egusi Soup",
+      "short_description": "Placeholder description for layout preview (English only).",
+      "price": 0,
+      "currency": "CAD",
+      "images": [{ "src": "/images/food/egusi-tub.jpg", "alt": "Sample dish image" }],
+      "category": "Sample Soups",
+      "availability": "out_of_stock",
+      "featured": true,
+      "url": "https://biqbaq.example/products/sample-2"
+    },
+    {
+      "id": "sample-3",
+      "title": "Sample — Moi Moi",
+      "short_description": "Placeholder with no price, to preview missing fields.",
+      "images": [{ "src": "/images/food/moi-moi-leaves.jpg", "alt": "Sample dish image" }],
+      "category": "Sample Sides",
+      "featured": true,
+      "url": "https://biqbaq.example/products/sample-3"
+    },
+    {
+      "id": "sample-4",
+      "title": "Sample — Untrusted Link",
+      "short_description": "Placeholder whose URL fails validation, to preview the disabled order state.",
+      "price": 0,
+      "currency": "CAD",
+      "category": "Sample Soups",
+      "url": "http://not-allowed.example/products/sample-4"
+    }
+  ]
+}

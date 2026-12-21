@@ -1,0 +1,445 @@
+{
+  "meta": {
+    "tagline": "Cuisine nigériane maison en Ontario",
+    "defaultDescription": "Cuisine nigériane maison préparée fraîche en Ontario, au Canada — riz jollof, soupes, accompagnements, protéines, plateaux de fête et service traiteur. Parcourez le menu et commandez en ligne.",
+    "home": {
+      "title": "{brand} — Cuisine nigériane en Ontario, Canada",
+      "description": "Riz jollof, egusi, efo riro, viandes pimentées, plateaux de fête et plus — une cuisine nigériane maison préparée fraîche en Ontario. Parcourez le menu et commandez en ligne."
+    },
+    "menu": {
+      "title": "Menu",
+      "description": "Parcourez notre menu nigérian — plats de riz, soupes, accompagnements, protéines et à-côtés. Les commandes se font en toute sécurité sur Biqbaq."
+    },
+    "catering": {
+      "title": "Traiteur et plateaux de fête",
+      "description": "Plateaux de fête nigérians, bouchées, soupes et service traiteur pour anniversaires, mariages, dîners d'affaires et événements partout en Ontario."
+    },
+    "gallery": {
+      "title": "Galerie",
+      "description": "Un aperçu de notre jollof, de nos soupes, de nos protéines et de nos plateaux de fête."
+    },
+    "about": {
+      "title": "Notre cuisine",
+      "description": "L'histoire et le soin derrière notre cuisine nigériane maison."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Écrivez-nous au sujet des commandes, du service traiteur ou de toute autre question. Au service de l'Ontario, Canada."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "catering": "Traiteur",
+    "gallery": "Galerie",
+    "about": "Notre cuisine",
+    "contact": "Contact",
+    "order": "Commander",
+    "menuLabel": "Navigation",
+    "openMenu": "Ouvrir la navigation",
+    "closeMenu": "Fermer la navigation",
+    "primary": "Principale",
+    "skipToContent": "Aller au contenu",
+    "homeLabel": "{brand} — accueil"
+  },
+  "theme": {
+    "toggle": "Changer le thème de couleur",
+    "light": "Mode clair",
+    "dark": "Mode sombre",
+    "switchToLight": "Passer au mode clair",
+    "switchToDark": "Passer au mode sombre"
+  },
+  "language": {
+    "label": "Langue",
+    "switchTo": "Changer la langue pour {language}",
+    "en": "English",
+    "fr": "Français"
+  },
+  "common": {
+    "serviceArea": "Au service de l'Ontario, Canada",
+    "ontarioCanada": "Ontario, Canada",
+    "orderNow": "Commander",
+    "browseMenu": "Parcourir le menu",
+    "planCatering": "Planifier un traiteur",
+    "requestQuote": "Demander une soumission",
+    "viewGallery": "Voir la galerie",
+    "readOurStory": "Lire notre histoire",
+    "viewAll": "Tout voir",
+    "comingSoon": "Bientôt disponible",
+    "close": "Fermer",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "retry": "Réessayer",
+    "backHome": "Retour à l'accueil",
+    "required": "obligatoire",
+    "optional": "facultatif",
+    "from": "À partir de {price}",
+    "opensInNewTab": "(s'ouvre dans un nouvel onglet)",
+    "placeholderImage": "Photo à venir",
+    "confirmNote": "Les demandes de traiteur sont confirmées par notre cuisine par courriel ou par téléphone."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Préparé frais en Ontario",
+      "titleLine1": "La cuisine",
+      "titleLine2": "nigériane maison,",
+      "titleLine3": "faite avec amour.",
+      "lede": "Jollof fumé, egusi généreux, viandes pimentées et tous les classiques réconfortants — cuisinés en petites quantités et prêts pour votre table.",
+      "badge": "Jollof · Soupes · Plateaux de fête"
+    },
+    "intro": {
+      "eyebrow": "Pourquoi notre cuisine",
+      "title": "Le goût de la maison, où que vous soyez.",
+      "body": "Nous cuisinons les plats avec lesquels nous avons grandi — comme ils doivent être. De vrais ingrédients, des ragoûts mijotés et des portions généreuses, pour les repas de tous les jours comme pour les grandes célébrations.",
+      "pillars": {
+        "fresh": {
+          "title": "Préparé frais",
+          "body": "Cuisiné en petites quantités pour que chaque commande ait le goût de la marmite."
+        },
+        "authentic": {
+          "title": "Saveurs authentiques",
+          "body": "Recettes traditionnelles, assaisonnement juste et la profondeur fumée dont vous vous souvenez."
+        },
+        "generous": {
+          "title": "Portions généreuses",
+          "body": "Des portions copieuses à partager — ou à garder pour soi."
+        }
+      }
+    },
+    "dishes": {
+      "eyebrow": "Au menu",
+      "title": "Plats populaires",
+      "description": "Quelques favoris de notre cuisine. Parcourez-les ici, puis finalisez votre commande en toute sécurité sur Biqbaq."
+    },
+    "howItWorks": {
+      "eyebrow": "Comment commander",
+      "title": "De notre marmite à votre table",
+      "steps": {
+        "browse": {
+          "title": "Parcourez le menu",
+          "body": "Découvrez nos plats de riz, soupes, accompagnements, protéines et à-côtés."
+        },
+        "order": {
+          "title": "Commandez sur Biqbaq",
+          "body": "Choisissez un plat et vous serez redirigé vers Biqbaq pour commander et payer en toute sécurité."
+        },
+        "enjoy": {
+          "title": "Régalez-vous",
+          "body": "Finalisez votre commande sur Biqbaq, puis savourez chaque bouchée."
+        }
+      }
+    },
+    "soups": {
+      "eyebrow": "Soupes et accompagnements",
+      "title": "Des soupes riches et mijotées",
+      "body": "Egusi, efo riro et soupes aux légumes garnies de protéines variées — parfaites avec l'igname pilée, l'eba ou le fufu.",
+      "cta": "Découvrir les soupes"
+    },
+    "trays": {
+      "eyebrow": "Plateaux de fête",
+      "title": "Vous recevez du monde?",
+      "body": "Jollof, riz frit, viandes pimentées, plantain et plus en plateaux de fête pour les anniversaires, les owambes, les dîners d'affaires et toutes les célébrations.",
+      "cta": "Planifier un traiteur"
+    },
+    "gallery": {
+      "eyebrow": "De notre cuisine",
+      "title": "Tout juste sorti de la marmite",
+      "description": "Un avant-goût de ce que nous cuisinons chaque semaine."
+    },
+    "about": {
+      "eyebrow": "Notre cuisine",
+      "title": "Cuisiné avec soin, servi avec fierté.",
+      "body": "Notre cuisine apporte le réconfort de la cuisine familiale nigériane aux familles, aux étudiants et aux amateurs de bonne table partout en Ontario — une assiette généreuse à la fois."
+    },
+    "testimonials": {
+      "eyebrow": "Mots gentils",
+      "title": "Ce que disent nos clients"
+    },
+    "social": {
+      "eyebrow": "Suivez-nous",
+      "title": "Voyez ce qui mijote",
+      "cta": "Suivre {handle}"
+    },
+    "cta": {
+      "title": "Vous organisez un événement?",
+      "body": "Parlez-nous de votre événement, du nombre d'invités et de vos plats préférés. Nous vous répondrons pour confirmer les détails."
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Notre cuisine",
+      "title": "La cuisine maison nigériane, faite avec cœur",
+      "lede": "Une seule cuisine, un amour des saveurs franches et la promesse de cuisiner chaque plat comme il se doit."
+    },
+    "intro": {
+      "eyebrow": "Découvrez notre cuisine",
+      "title": "Une cuisine nigériane au service de l'Ontario, Canada.",
+      "body": "Nous préparons une cuisine nigériane maison — du jollof de fête et du riz frit à l'egusi, à l'efo riro et aux viandes pimentées — pour les repas quotidiens, les rassemblements et les célébrations."
+    },
+    "chefPlaceholder": "Photo du chef à venir",
+    "story": {
+      "eyebrow": "Notre histoire",
+      "title": "Née autour de la marmite familiale",
+      "body": "Notre cuisine est née d'une idée simple : tout le monde mérite une assiette qui a le goût de la maison. Chaque marmite est assaisonnée avec patience, chaque plateau est rempli généreusement et chaque commande est préparée avec le même soin que pour notre propre famille."
+    },
+    "values": {
+      "eyebrow": "Nos convictions",
+      "title": "Notre promesse",
+      "items": {
+        "fresh": {
+          "title": "Toujours frais",
+          "body": "Nous cuisinons en petites quantités pour préserver la saveur et la qualité."
+        },
+        "authentic": {
+          "title": "Fidèle à la tradition",
+          "body": "Des recettes classiques et un assaisonnement juste — aucun compromis sur le goût."
+        },
+        "generous": {
+          "title": "Fait pour partager",
+          "body": "Des portions généreuses, parce que la bonne nourriture rassemble."
+        }
+      }
+    },
+    "specialties": {
+      "eyebrow": "Spécialités",
+      "title": "Ce que nous aimons cuisiner",
+      "items": {
+        "jollof": "Riz jollof fumé de fête",
+        "friedRice": "Riz frit nigérian",
+        "soups": "Soupes egusi, efo riro et aux légumes",
+        "proteins": "Viandes pimentées, poulet et poisson",
+        "sides": "Dodo, moi moi et accompagnements",
+        "trays": "Plateaux de fête et bouchées"
+      }
+    },
+    "qualifications": {
+      "eyebrow": "Expérience",
+      "title": "Expérience et certifications"
+    },
+    "cta": {
+      "title": "Vous avez faim?",
+      "body": "Parcourez le menu et commandez vos favoris, ou planifiez un traiteur pour votre prochain événement."
+    }
+  },
+  "menu": {
+    "hero": {
+      "eyebrow": "Le menu",
+      "title": "Notre menu",
+      "lede": "Plats de riz, soupes, accompagnements, protéines et à-côtés. Parcourez-les ici et finalisez votre commande en toute sécurité sur Biqbaq."
+    },
+    "orderNote": "Les commandes et le paiement sont gérés en toute sécurité par Biqbaq.",
+    "searchLabel": "Rechercher un plat",
+    "searchPlaceholder": "Rechercher jollof, egusi…",
+    "categoryLabel": "Catégorie",
+    "allCategories": "Toutes les catégories",
+    "sortLabel": "Trier par",
+    "sort": {
+      "featured": "Populaires",
+      "priceAsc": "Prix : croissant",
+      "priceDesc": "Prix : décroissant",
+      "nameAsc": "Nom : A à Z"
+    },
+    "resultsCount": "{count, plural, =0 {Aucun plat} one {# plat} other {# plats}}",
+    "clearFilters": "Effacer les filtres",
+    "noResultsTitle": "Aucun plat correspondant",
+    "noResultsBody": "Essayez une autre recherche ou catégorie.",
+    "emptyTitle": "Le menu est en cours de mise à jour",
+    "emptyBody": "Aucun plat n'est disponible pour le moment. Revenez bientôt.",
+    "errorTitle": "Impossible de charger le menu",
+    "errorBody": "Notre menu est temporairement indisponible. Veuillez réessayer dans un instant.",
+    "notConfiguredBody": "La commande en ligne n'est pas encore connectée. Revenez bientôt.",
+    "viewDish": "Voir le plat",
+    "viewOnBiqbaq": "Voir sur Biqbaq",
+    "orderOnBiqbaq": "Commander sur Biqbaq",
+    "orderUnavailable": "Lien de commande indisponible",
+    "redirectNote": "Vous serez redirigé vers Biqbaq pour finaliser votre commande.",
+    "availability": {
+      "in_stock": "Disponible",
+      "out_of_stock": "Épuisé",
+      "low_stock": "Quantité limitée",
+      "preorder": "Précommande"
+    },
+    "backToMenu": "Retour au menu",
+    "englishOnly": "Les détails du plat sont fournis par Biqbaq en anglais.",
+    "details": "Détails",
+    "imageCount": "Image {current} sur {total}",
+    "sampleDataBanner": "Aperçu de développement — données d'exemple locales, pas les plats Biqbaq en direct."
+  },
+  "catering": {
+    "hero": {
+      "eyebrow": "Traiteur",
+      "title": "Traiteur et plateaux de fête",
+      "lede": "Des rassemblements intimes aux grandes owambes — une cuisine nigériane généreuse pour toutes les célébrations en Ontario."
+    },
+    "offeringsTitle": "Nos services traiteur",
+    "pricingNote": "Le prix dépend du menu, du nombre d'invités et du lieu — demandez une soumission et nous vous répondrons.",
+    "requestThis": "Demander une soumission",
+    "offerings": {
+      "partyTrays": {
+        "title": "Plateaux de fête",
+        "description": "Jollof, riz frit, pâtes, viandes pimentées et plantain en plateaux de fête prêts à servir."
+      },
+      "smallChops": {
+        "title": "Bouchées et accompagnements",
+        "description": "Moi moi, puff-puff, plantain et bouchées pour régaler vos invités."
+      },
+      "soups": {
+        "title": "Soupes en contenants",
+        "description": "Soupes egusi, efo riro et aux légumes avec protéines variées, dans des contenants pratiques."
+      },
+      "officeLunch": {
+        "title": "Dîners d'affaires",
+        "description": "Repas emballés individuellement pour les dîners d'équipe, les réunions et les événements d'entreprise."
+      },
+      "events": {
+        "title": "Mariages et événements",
+        "description": "Service traiteur complet pour mariages, anniversaires, baptêmes et événements communautaires."
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "Comment ça marche",
+      "title": "Demander, confirmer, célébrer",
+      "steps": {
+        "request": {
+          "title": "Envoyez une demande",
+          "body": "Indiquez la date, le nombre d'invités, le lieu et vos plats préférés."
+        },
+        "confirm": {
+          "title": "Nous confirmons",
+          "body": "Nous vérifions nos disponibilités et vous envoyons une soumission — rien n'est réservé automatiquement."
+        },
+        "enjoy": {
+          "title": "Célébrez",
+          "body": "Nous préparons tout frais pour votre événement."
+        }
+      }
+    },
+    "formTitle": "Demander une soumission traiteur",
+    "notice": {
+      "title": "Ceci est une demande, pas une réservation confirmée",
+      "body": "L'envoi de ce formulaire ne réserve aucune date. Nous examinerons votre demande et communiquerons avec vous pour confirmer la disponibilité, le menu et le prix."
+    },
+    "form": {
+      "legendContact": "Vos coordonnées",
+      "legendEvent": "Détails de l'événement",
+      "fullName": "Nom complet",
+      "email": "Adresse courriel",
+      "phone": "Numéro de téléphone",
+      "phoneHint": "Pour que nous puissions vous joindre au sujet de votre demande.",
+      "offering": "Type de traiteur",
+      "offeringPlaceholder": "Choisissez un type de traiteur",
+      "date": "Date de l'événement",
+      "time": "Heure du service",
+      "guests": "Nombre d'invités",
+      "eventType": "Type d'événement",
+      "eventTypePlaceholder": "p. ex. anniversaire, mariage, dîner d'affaires",
+      "location": "Lieu de l'événement",
+      "locationHint": "Ville ou adresse en Ontario, p. ex. Toronto, Ottawa, Brampton.",
+      "dishes": "Plats qui vous intéressent",
+      "dishesPlaceholder": "p. ex. riz jollof, poulet pimenté, moi moi",
+      "message": "Renseignements supplémentaires",
+      "messagePlaceholder": "Restrictions alimentaires, niveau de piquant, livraison ou cueillette, tout autre détail utile…",
+      "consent": "Je comprends qu'il s'agit d'une demande de traiteur, non confirmée tant que la cuisine ne m'a pas contacté.",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi…"
+    },
+    "success": {
+      "title": "Votre demande a bien été reçue",
+      "body": "Merci, {name}. Nous examinerons votre demande de traiteur et communiquerons avec vous sous peu. Votre événement n'est pas confirmé tant que vous n'avez pas eu de nos nouvelles.",
+      "again": "Envoyer une autre demande"
+    }
+  },
+  "gallery": {
+    "hero": {
+      "eyebrow": "Galerie",
+      "title": "Tout droit de notre cuisine",
+      "lede": "Jollof, soupes, protéines et plateaux de fête. Choisissez une catégorie pour explorer."
+    },
+    "filterLabel": "Filtrer par catégorie",
+    "all": "Tout",
+    "categories": {
+      "rice": "Plats de riz",
+      "soups": "Soupes et accompagnements",
+      "proteins": "Protéines",
+      "trays": "Plateaux de fête",
+      "sides": "À-côtés"
+    },
+    "empty": "De nouvelles photos dans cette catégorie arrivent bientôt.",
+    "openImage": "Ouvrir l'image : {alt}",
+    "lightbox": "Visionneuse d'images",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire",
+    "counter": "{current} sur {total}"
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Nous joindre",
+      "lede": "Des questions sur le menu, une commande ou le service traiteur? Écrivez-nous et nous vous répondrons dès que possible."
+    },
+    "info": {
+      "title": "Coordonnées",
+      "area": "Zone desservie",
+      "email": "Courriel",
+      "phone": "Téléphone",
+      "social": "Réseaux sociaux",
+      "formOnly": "Le moyen le plus rapide de nous joindre est le formulaire de contact."
+    },
+    "cateringPrompt": "Vous planifiez un événement?",
+    "cateringLink": "Demander une soumission traiteur",
+    "form": {
+      "name": "Nom",
+      "email": "Courriel",
+      "phone": "Numéro de téléphone",
+      "subject": "Objet",
+      "message": "Message",
+      "submit": "Envoyer le message",
+      "submitting": "Envoi…"
+    },
+    "success": {
+      "title": "Message envoyé",
+      "body": "Merci de nous avoir écrit. Nous vous répondrons sous peu.",
+      "again": "Envoyer un autre message"
+    }
+  },
+  "forms": {
+    "errors": {
+      "generic": "Une erreur s'est produite lors de l'envoi. Veuillez réessayer.",
+      "rateLimited": "Trop d'envois. Veuillez patienter quelques minutes et réessayer.",
+      "unavailable": "Le formulaire est temporairement indisponible. Veuillez réessayer plus tard.",
+      "invalid": "Veuillez vérifier les champs indiqués."
+    }
+  },
+  "validation": {
+    "required": "Ce champ est obligatoire.",
+    "nameTooShort": "Veuillez entrer votre nom complet.",
+    "tooLong": "Ce texte est trop long.",
+    "email": "Veuillez entrer une adresse courriel valide.",
+    "phone": "Veuillez entrer un numéro de téléphone valide.",
+    "offering": "Veuillez choisir un type de traiteur.",
+    "date": "Veuillez choisir une date valide.",
+    "datePast": "Veuillez choisir une date future.",
+    "time": "Veuillez choisir une heure valide.",
+    "guests": "Veuillez entrer un nombre d'invités entre 1 et 2000.",
+    "messageTooShort": "Veuillez écrire un peu plus (au moins 10 caractères).",
+    "consent": "Veuillez confirmer que vous comprenez qu'il s'agit d'une demande."
+  },
+  "footer": {
+    "tagline": "Cuisine nigériane maison préparée fraîche en Ontario, Canada.",
+    "explore": "Explorer",
+    "connect": "Nous suivre",
+    "serviceArea": "Zone desservie",
+    "orderNote": "Les commandes en ligne se font en toute sécurité sur Biqbaq.",
+    "rights": "© {year} {brand}. Tous droits réservés.",
+    "cateringNote": "Les demandes de traiteur sont confirmées par notre cuisine."
+  },
+  "errors": {
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "errorTitle": "Une erreur s'est produite",
+    "errorBody": "Une erreur inattendue s'est produite. Veuillez réessayer."
+  },
+  "email": {
+    "cateringAutoResponse": "Merci pour votre demande de traiteur. Nous l'avons bien reçue et l'examinerons personnellement. Veuillez noter : votre événement n'est PAS confirmé tant que notre cuisine ne communique pas directement avec vous pour confirmer la disponibilité, le menu et le prix."
+  }
+}

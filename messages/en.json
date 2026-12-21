@@ -1,0 +1,445 @@
+{
+  "meta": {
+    "tagline": "Home-style Nigerian food in Ontario",
+    "defaultDescription": "Home-style Nigerian food made fresh in Ontario, Canada — jollof rice, soups, swallows, proteins, party trays and catering. Browse the menu and order online.",
+    "home": {
+      "title": "{brand} — Nigerian Food in Ontario, Canada",
+      "description": "Jollof rice, egusi, efo riro, peppered meats, party trays and more — home-style Nigerian food made fresh in Ontario. Browse the menu and order online."
+    },
+    "menu": {
+      "title": "Menu",
+      "description": "Browse our Nigerian menu — rice dishes, soups, swallows, proteins and sides. Orders are completed securely on Biqbaq."
+    },
+    "catering": {
+      "title": "Catering & Party Trays",
+      "description": "Nigerian party trays, small chops, soups and catering for birthdays, weddings, office lunches and events across Ontario."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "A look at our jollof, soups, proteins and party trays."
+    },
+    "about": {
+      "title": "Our Kitchen",
+      "description": "The story and care behind our home-style Nigerian cooking."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch about orders, catering or anything else. Serving Ontario, Canada."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "catering": "Catering",
+    "gallery": "Gallery",
+    "about": "Our Kitchen",
+    "contact": "Contact",
+    "order": "Order Now",
+    "menuLabel": "Navigation",
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation",
+    "primary": "Primary",
+    "skipToContent": "Skip to content",
+    "homeLabel": "{brand} — home"
+  },
+  "theme": {
+    "toggle": "Toggle colour theme",
+    "light": "Light mode",
+    "dark": "Dark mode",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Switch language to {language}",
+    "en": "English",
+    "fr": "Français"
+  },
+  "common": {
+    "serviceArea": "Serving Ontario, Canada",
+    "ontarioCanada": "Ontario, Canada",
+    "orderNow": "Order Now",
+    "browseMenu": "Browse the menu",
+    "planCatering": "Plan your catering",
+    "requestQuote": "Request a catering quote",
+    "viewGallery": "View the gallery",
+    "readOurStory": "Read our story",
+    "viewAll": "View all",
+    "comingSoon": "Coming soon",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "retry": "Try again",
+    "backHome": "Back to home",
+    "required": "required",
+    "optional": "optional",
+    "from": "From {price}",
+    "opensInNewTab": "(opens in a new tab)",
+    "placeholderImage": "Photo coming soon",
+    "confirmNote": "Catering requests are confirmed by our kitchen by email or phone."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Made fresh in Ontario",
+      "titleLine1": "Home-style",
+      "titleLine2": "Nigerian food,",
+      "titleLine3": "made with love.",
+      "lede": "Smoky party jollof, rich egusi, peppered meats and every comfort in between — cooked in small batches and ready for your table.",
+      "badge": "Jollof · Soups · Party trays"
+    },
+    "intro": {
+      "eyebrow": "Why our kitchen",
+      "title": "The taste of home, wherever you are.",
+      "body": "We cook the dishes we grew up with — the way they're meant to taste. Real ingredients, slow-cooked stews and generous portions, for everyday meals and big celebrations alike.",
+      "pillars": {
+        "fresh": {
+          "title": "Cooked fresh",
+          "body": "Prepared in small batches so every order tastes like it came straight from the pot."
+        },
+        "authentic": {
+          "title": "Authentic flavour",
+          "body": "Traditional recipes, proper seasoning and the smoky depth you remember."
+        },
+        "generous": {
+          "title": "Generous portions",
+          "body": "Hearty servings made for sharing — or for keeping all to yourself."
+        }
+      }
+    },
+    "dishes": {
+      "eyebrow": "On the menu",
+      "title": "Popular dishes",
+      "description": "A few favourites from our kitchen. Browse here, then complete your order securely on Biqbaq."
+    },
+    "howItWorks": {
+      "eyebrow": "How ordering works",
+      "title": "From our pot to your table",
+      "steps": {
+        "browse": {
+          "title": "Browse the menu",
+          "body": "Explore rice dishes, soups, swallows, proteins and sides."
+        },
+        "order": {
+          "title": "Order on Biqbaq",
+          "body": "Choose a dish and you'll be taken to Biqbaq to place and pay for your order securely."
+        },
+        "enjoy": {
+          "title": "Enjoy",
+          "body": "Complete your order on Biqbaq, then enjoy every bite."
+        }
+      }
+    },
+    "soups": {
+      "eyebrow": "Soups & swallows",
+      "title": "Rich, slow-cooked soups",
+      "body": "Egusi, efo riro and vegetable soups packed with assorted proteins — perfect with pounded yam, eba or fufu.",
+      "cta": "Explore soups"
+    },
+    "trays": {
+      "eyebrow": "Party trays",
+      "title": "Feeding a crowd?",
+      "body": "Jollof, fried rice, peppered meats, plantain and more in party-sized trays for birthdays, owambes, office lunches and every celebration.",
+      "cta": "Plan your catering"
+    },
+    "gallery": {
+      "eyebrow": "From our kitchen",
+      "title": "Fresh from the pot",
+      "description": "A taste of what we cook every week."
+    },
+    "about": {
+      "eyebrow": "Our kitchen",
+      "title": "Cooked with care, served with pride.",
+      "body": "Our kitchen brings the comfort of Nigerian home cooking to families, students and food lovers across Ontario — one generous plate at a time."
+    },
+    "testimonials": {
+      "eyebrow": "Kind words",
+      "title": "From our customers"
+    },
+    "social": {
+      "eyebrow": "Follow along",
+      "title": "See what's cooking",
+      "cta": "Follow {handle}"
+    },
+    "cta": {
+      "title": "Hosting something special?",
+      "body": "Tell us about your event, guest count and the dishes you love. We'll get back to you to confirm the details."
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Our kitchen",
+      "title": "Nigerian home cooking, made with heart",
+      "lede": "A single kitchen, a love for bold flavours and a promise to cook every dish the way it should taste."
+    },
+    "intro": {
+      "eyebrow": "Meet the kitchen",
+      "title": "A Nigerian kitchen serving Ontario, Canada.",
+      "body": "We prepare home-style Nigerian food — from party jollof and fried rice to egusi, efo riro and peppered meats — for everyday meals, gatherings and celebrations."
+    },
+    "chefPlaceholder": "Chef photo coming soon",
+    "story": {
+      "eyebrow": "Our story",
+      "title": "Started around the family pot",
+      "body": "Our kitchen began with a simple idea: everyone deserves a plate that tastes like home. Every pot is seasoned patiently, every tray is packed generously, and every order is made with the same care we'd give our own family."
+    },
+    "values": {
+      "eyebrow": "What we believe",
+      "title": "Our promise",
+      "items": {
+        "fresh": {
+          "title": "Fresh, every time",
+          "body": "We cook in small batches so flavour and quality never slip."
+        },
+        "authentic": {
+          "title": "True to tradition",
+          "body": "Classic recipes and proper seasoning — no shortcuts on taste."
+        },
+        "generous": {
+          "title": "Made to share",
+          "body": "Generous portions, because good food is meant to bring people together."
+        }
+      }
+    },
+    "specialties": {
+      "eyebrow": "Specialties",
+      "title": "What we love to cook",
+      "items": {
+        "jollof": "Smoky party jollof rice",
+        "friedRice": "Nigerian fried rice",
+        "soups": "Egusi, efo riro & vegetable soups",
+        "proteins": "Peppered meats, chicken & fish",
+        "sides": "Dodo, moi moi & sides",
+        "trays": "Party trays & small chops"
+      }
+    },
+    "qualifications": {
+      "eyebrow": "Experience",
+      "title": "Experience & certifications"
+    },
+    "cta": {
+      "title": "Hungry yet?",
+      "body": "Browse the menu and order your favourites, or plan catering for your next event."
+    }
+  },
+  "menu": {
+    "hero": {
+      "eyebrow": "The menu",
+      "title": "Our menu",
+      "lede": "Rice dishes, soups, swallows, proteins and sides. Browse here and complete your order securely on Biqbaq."
+    },
+    "orderNote": "Orders and payment are handled securely on Biqbaq.",
+    "searchLabel": "Search dishes",
+    "searchPlaceholder": "Search jollof, egusi…",
+    "categoryLabel": "Category",
+    "allCategories": "All categories",
+    "sortLabel": "Sort by",
+    "sort": {
+      "featured": "Popular",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "nameAsc": "Name: A to Z"
+    },
+    "resultsCount": "{count, plural, =0 {No dishes} one {# dish} other {# dishes}}",
+    "clearFilters": "Clear filters",
+    "noResultsTitle": "No matching dishes",
+    "noResultsBody": "Try a different search or category.",
+    "emptyTitle": "The menu is being updated",
+    "emptyBody": "No dishes are available right now. Please check back soon.",
+    "errorTitle": "We couldn't load the menu",
+    "errorBody": "Our menu is temporarily unavailable. Please try again in a moment.",
+    "notConfiguredBody": "Online ordering hasn't been connected yet. Please check back soon.",
+    "viewDish": "View dish",
+    "viewOnBiqbaq": "View on Biqbaq",
+    "orderOnBiqbaq": "Order on Biqbaq",
+    "orderUnavailable": "Ordering link unavailable",
+    "redirectNote": "You'll be taken to Biqbaq to complete your order.",
+    "availability": {
+      "in_stock": "Available",
+      "out_of_stock": "Sold out",
+      "low_stock": "Limited",
+      "preorder": "Pre-order"
+    },
+    "backToMenu": "Back to menu",
+    "englishOnly": "Dish details are provided by Biqbaq in English.",
+    "details": "Details",
+    "imageCount": "Image {current} of {total}",
+    "sampleDataBanner": "Development preview — showing local sample data, not live Biqbaq dishes."
+  },
+  "catering": {
+    "hero": {
+      "eyebrow": "Catering",
+      "title": "Catering & party trays",
+      "lede": "From intimate gatherings to full owambes — generous Nigerian food for every celebration across Ontario."
+    },
+    "offeringsTitle": "What we cater",
+    "pricingNote": "Pricing depends on menu, guest count and location — request a quote and we'll get back to you.",
+    "requestThis": "Request a quote",
+    "offerings": {
+      "partyTrays": {
+        "title": "Party trays",
+        "description": "Jollof, fried rice, pasta, peppered meats and plantain in party-sized trays, ready to serve."
+      },
+      "smallChops": {
+        "title": "Small chops & sides",
+        "description": "Moi moi, puff-puff, plantain and finger foods to keep guests happy."
+      },
+      "soups": {
+        "title": "Soups by the tub",
+        "description": "Egusi, efo riro and vegetable soups with assorted proteins, packed in convenient tubs."
+      },
+      "officeLunch": {
+        "title": "Office lunches",
+        "description": "Individually packed meals for team lunches, meetings and corporate events."
+      },
+      "events": {
+        "title": "Weddings & events",
+        "description": "Full catering for weddings, birthdays, naming ceremonies and community events."
+      }
+    },
+    "howItWorks": {
+      "eyebrow": "How it works",
+      "title": "Request, confirm, celebrate",
+      "steps": {
+        "request": {
+          "title": "Send a request",
+          "body": "Tell us your date, guest count, location and favourite dishes."
+        },
+        "confirm": {
+          "title": "We confirm",
+          "body": "We review availability and contact you with a quote — nothing is booked automatically."
+        },
+        "enjoy": {
+          "title": "Celebrate",
+          "body": "We prepare everything fresh for your event."
+        }
+      }
+    },
+    "formTitle": "Request a catering quote",
+    "notice": {
+      "title": "This is a request, not a confirmed booking",
+      "body": "Submitting this form doesn't reserve a date. We'll review your request and contact you to confirm availability, menu and pricing."
+    },
+    "form": {
+      "legendContact": "Your details",
+      "legendEvent": "Event details",
+      "fullName": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "phoneHint": "So we can reach you about your request.",
+      "offering": "Catering type",
+      "offeringPlaceholder": "Select a catering type",
+      "date": "Event date",
+      "time": "Serving time",
+      "guests": "Number of guests",
+      "eventType": "Event type",
+      "eventTypePlaceholder": "e.g. Birthday, wedding, office lunch",
+      "location": "Event location",
+      "locationHint": "City or address in Ontario, e.g. Toronto, Ottawa, Brampton.",
+      "dishes": "Dishes you're interested in",
+      "dishesPlaceholder": "e.g. Jollof rice, peppered chicken, moi moi",
+      "message": "Additional information",
+      "messagePlaceholder": "Dietary needs, spice level, delivery or pickup, anything else we should know…",
+      "consent": "I understand this is a catering request and is not confirmed until the kitchen contacts me.",
+      "submit": "Send Request",
+      "submitting": "Sending…"
+    },
+    "success": {
+      "title": "Your request has been received",
+      "body": "Thank you, {name}. We'll review your catering request and contact you soon. Your event is not confirmed until you hear from us.",
+      "again": "Send another request"
+    }
+  },
+  "gallery": {
+    "hero": {
+      "eyebrow": "Gallery",
+      "title": "Fresh from our kitchen",
+      "lede": "Jollof, soups, proteins and party trays. Select a category to explore."
+    },
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "categories": {
+      "rice": "Rice dishes",
+      "soups": "Soups & swallows",
+      "proteins": "Proteins",
+      "trays": "Party trays",
+      "sides": "Sides"
+    },
+    "empty": "New photos in this category are coming soon.",
+    "openImage": "Open image: {alt}",
+    "lightbox": "Image viewer",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "counter": "{current} of {total}"
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Get in touch",
+      "lede": "Questions about the menu, an order or catering? Send us a message and we'll reply as soon as possible."
+    },
+    "info": {
+      "title": "Contact details",
+      "area": "Service area",
+      "email": "Email",
+      "phone": "Phone",
+      "social": "Social",
+      "formOnly": "The fastest way to reach us is through the contact form."
+    },
+    "cateringPrompt": "Planning an event?",
+    "cateringLink": "Request a catering quote",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "submitting": "Sending…"
+    },
+    "success": {
+      "title": "Message sent",
+      "body": "Thank you for reaching out. We'll get back to you soon.",
+      "again": "Send another message"
+    }
+  },
+  "forms": {
+    "errors": {
+      "generic": "Something went wrong while sending. Please try again.",
+      "rateLimited": "Too many submissions. Please wait a few minutes and try again.",
+      "unavailable": "The form is temporarily unavailable. Please try again later.",
+      "invalid": "Please check the highlighted fields."
+    }
+  },
+  "validation": {
+    "required": "This field is required.",
+    "nameTooShort": "Please enter your full name.",
+    "tooLong": "This is too long.",
+    "email": "Please enter a valid email address.",
+    "phone": "Please enter a valid phone number.",
+    "offering": "Please select a catering type.",
+    "date": "Please choose a valid date.",
+    "datePast": "Please choose a future date.",
+    "time": "Please choose a valid time.",
+    "guests": "Please enter a number of guests between 1 and 2000.",
+    "messageTooShort": "Please write a little more (at least 10 characters).",
+    "consent": "Please confirm you understand this is a request."
+  },
+  "footer": {
+    "tagline": "Home-style Nigerian food made fresh in Ontario, Canada.",
+    "explore": "Explore",
+    "connect": "Connect",
+    "serviceArea": "Service area",
+    "orderNote": "Online orders are completed securely on Biqbaq.",
+    "rights": "© {year} {brand}. All rights reserved.",
+    "cateringNote": "Catering requests are confirmed by our kitchen."
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you're looking for doesn't exist or has moved.",
+    "errorTitle": "Something went wrong",
+    "errorBody": "An unexpected error occurred. Please try again."
+  },
+  "email": {
+    "cateringAutoResponse": "Thank you for your catering request. We have received it and will review it personally. Please note: your event is NOT confirmed until our kitchen contacts you directly to confirm availability, menu and pricing."
+  }
+}
